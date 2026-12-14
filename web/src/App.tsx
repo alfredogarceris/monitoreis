@@ -86,6 +86,20 @@ export default function App() {
     };
   }, []);
 
+  useEffect(() => {
+    if (!token) return;
+    const url = new URL(window.location.href);
+    if (url.searchParams.has('pair') || url.searchParams.has('fp')) {
+      url.searchParams.delete('pair');
+      url.searchParams.delete('fp');
+      window.history.replaceState(
+        {},
+        '',
+        `${url.pathname}${url.search}${url.hash}`,
+      );
+    }
+  }, [token]);
+
   if (!token) {
     return (
       <PairScreen
