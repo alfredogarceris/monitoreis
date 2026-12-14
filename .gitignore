@@ -1,13 +1,23 @@
-node_modules/ 
-dist/ 
-.env 
-.env.local 
-agent/data/ 
-agent/dist/ 
-web/dist/ 
-android/.gradle/ 
-android/build/ 
-android/local.properties 
-android/.idea/ 
+node_modules/
+dist/
+.env
+.env.local
+agent/data/
+agent/dist/
+web/dist/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+
+# Logs y estado local
 *.log
 /.commandcode/
