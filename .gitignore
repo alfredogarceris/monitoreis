@@ -1,0 +1,13 @@
+node_modules/ 
+dist/ 
+.env 
+.env.local 
+agent/data/ 
+agent/dist/ 
+web/dist/ 
+android/.gradle/ 
+android/build/ 
+android/local.properties 
+android/.idea/ 
+*.log
+/.commandcode/

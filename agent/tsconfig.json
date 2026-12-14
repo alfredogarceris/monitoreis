@@ -1,0 +1,1 @@
+{"compilerOptions":{"rootDir":"src","outDir":"dist","module":"NodeNext","moduleResolution":"NodeNext","target":"ES2022","strict":true,"esModuleInterop":true,"skipLibCheck":true,"resolveJsonModule":true,"sourceMap":true,"declaration":false,"types":["node"]},"include":["src/**/*.ts"],"exclude":["dist","node_modules"]}
